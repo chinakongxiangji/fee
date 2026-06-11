@@ -5,6 +5,7 @@
   "main": "lib/index.js",
   "scripts": {
     "build": "babel src -d lib/ --verbose --copy-files && node script/build.js",
+    "test:unit": "jest --config jest.config.js",
     "prepublish": "npm run build"
   },
   "keywords": [],
@@ -14,11 +15,14 @@
     "lodash-es": "^4.17.11"
   },
   "devDependencies": {
-    "@babel/core": "^7.1.6",
-    "@babel/preset-env": "^7.1.6",
     "@babel/cli": "^7.1.5",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "babel-jest": "^30.4.1",
     "babel-loader": "^8.0.4",
     "chalk": "^2.4.1",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
     "ora": "^3.0.0",
     "shelljs": "^0.8.3",
     "standard": "^12.0.1",
